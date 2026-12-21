@@ -68,7 +68,7 @@ services:
     volumes: ["<base>/minecraft:/data"]
     # ports: 25565/tcp (Java), 19132/udp (Bedrock via Geyser), 8100/tcp (BlueMap), 25575/tcp (RCON, internal)
   web:
-    image: python:3.12-slim
+    image: python:3.15-slim
     user: "1000:1000"
     command: ["sh", "/src/web/deploy/start-web.sh"]
     depends_on:
